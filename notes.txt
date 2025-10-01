@@ -1,0 +1,28 @@
+
+
+
+RECOURCES:
+
+	- https://www.iana.org/assignments/uri-schemes/uri-schemes.xhtml    URI SCHEME LIST
+
+			
+
+
+
+
+
+LE FACTS:
+	- HOW MANY SCHEMES SHOUD WE DO FELLAS :   [ HTTP
+						    HTTPS
+						    FILE
+						    DATA
+						    VIEW-SOURCE
+
+
+					---------------------
+						    ftp?
+					            mailto????????
+					  		
+							-> WASM
+							-> WASM-JS   ( MAYBE TO TEST THE WASM JUST FOR THE LOLZ);
+						   	]
