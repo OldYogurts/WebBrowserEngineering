@@ -205,7 +205,7 @@ def EntitiesHandler(body):
 
 if __name__ == "__main__":
 	if len(sys.argv) == 1 :
-		url = "file:///Users/anthonykassis/Documents/FUN/web_browser/INTRO.txt"
+		url = "PATH/TO/INTRO.txt"
 		load(URL(url));
 	else:
 		load(URL(sys.argv[1]));

@@ -12,7 +12,7 @@ RECOURCES:
 
 
 LE FACTS:
-	- HOW MANY SCHEMES SHOUD WE DO FELLAS :   [ HTTP
+	- HOW MANY SCHEMES SHOUD DO ????      :   [ HTTP
 						    HTTPS
 						    FILE
 						    DATA
@@ -24,5 +24,5 @@ LE FACTS:
 					            mailto????????
 					  		
 							-> WASM
-							-> WASM-JS   ( MAYBE TO TEST THE WASM JUST FOR THE LOLZ);
+							-> WASM-JS   
 						   	]
